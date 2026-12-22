@@ -1,9 +1,49 @@
-<h1 align="center">Hi 👋, I'm aiangel7734</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+## 양동우 — 주식회사 이도생각
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+15년차 개발자입니다. 기획부터 설계·구현·운영까지 한 흐름으로 맡고, 규모에 따라 소규모 팀으로 움직입니다.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+주로 하는 일은 **이미 돌아가고 있는 시스템을 넘겨받아 운영 가능한 상태로 만드는 것**입니다. 인수인계 문서가 없거나, 배포본이 형상관리 밖에 있거나, 같은 값이 여러 곳에 흩어져 있어 한 곳만 고치면 어긋나는 상태를 자주 만납니다.
+
+- 웹 백엔드 · 관제/정산 서버 · 레거시 인수 운영
+- React Native 앱 · 관리자 웹 · 대시보드
+- 형상관리 체계 구축 · 운영 자동화
+
+---
+
+### 최근 작업
+
+| 기간 | 프로젝트 | 한 일 | 기술 |
+|---|---|---|---|
+| 2025.12 ~ 진행 중 | 전기차 충전 통합 플랫폼 재구축 | 6개 모듈 모노레포 통합, 충전 세션–정산 정합성 | Spring Boot · Vue.js · PostgreSQL · OCPP |
+| 2026.09 ~ 진행 중 | 택시 관제·콜센터·API 서버 인수 운영 | 구성 파악, 과금 단가 단일화, 형상관리 편입 | PHP · Apache · Node.js · MariaDB |
+| 2026.07 ~ 진행 중 | 통합 포털 신규 구축 (2개 서비스 통합) | 설계·개발·레거시 컷오버 PL | Next.js · TypeScript · PostgreSQL · Drizzle |
+| 2026.10 ~ 2026.11 | 운영 소스 미러 · 시크릿 가드 | 읽기전용 미러 구축, 푸시 전 자격증명 스캐너 | rsync · Python · Git |
+| 2026.12 | 택시 호출 앱 리뉴얼 (브랜드 3종) | 단일 코드베이스에서 3개 브랜드 분기 | React Native |
+| 2026.04 ~ 2026.09 | 예약·고객관리 SaaS | 기획·설계·풀스택 개발 | 웹 SaaS |
+
+---
+
+### 일하는 방식
+
+**측정하고 나서 말합니다.** "안 넘친다", "문제 없다"를 눈대중으로 판단하지 않습니다. 운영 소스 미러 작업에서 처음에는 PHP 파일만 훑어 자격증명이 4개라고 결론냈는데, 확장자 제한을 풀고 텍스트 1,600개를 전수로 다시 재니 31개였습니다. Node 소켓 서버의 `.js`에만 6개가 더 있었습니다.
+
+**검사기도 검사합니다.** 위 스캐너는 양성·음성 합성 픽스처 7종을 통과하지 못하면 검사를 건너뛰고 종료코드 2로 멈춥니다. 깨진 검사기가 내놓은 "0건"은 근거가 아니기 때문입니다.
+
+**한 곳만 고치고 끝내지 않습니다.** 공유되는 값(단가·상태값·스키마)을 바꿀 때는 그것을 읽고 쓰고 표시하고 계산하는 지점을 전수로 찾아 표로 만든 뒤 착수합니다. 과금 단가가 여러 파일에 하드코딩돼 있던 건을 이 방식으로 한 번에 맞췄습니다.
+
+**운영 중인 서버에서는 조회도 조심합니다.** 대용량 로그 전수 스캔이 서비스를 멈출 수 있다는 걸 실제로 겪은 뒤, 크기를 먼저 재고 구간만 읽으며 집계는 서버에서 끝내고 결과만 받는 방식으로 바꿨습니다.
+
+---
+
+### 이 계정의 저장소에 대해
+
+여기 공개된 저장소는 Git 워크플로 연습용입니다. **실제 업무 코드는 전부 고객사 자산이라 공개하지 않습니다.**
+
+작업 내역은 포트폴리오로 확인하실 수 있습니다.
+
+---
+
+### 연락
+
+- 이메일 · aiangel7734@gmail.com
+- 포트폴리오 · 요청 주시면 PDF로 보내드립니다
