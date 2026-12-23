@@ -45,5 +45,5 @@
 
 ### 연락
 
-- 이메일 · aiangel7734@gmail.com
+- 이메일 · ido.idea20@gmail.com
 - 포트폴리오 · 요청 주시면 PDF로 보내드립니다
